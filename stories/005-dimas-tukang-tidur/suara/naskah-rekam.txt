@@ -1,0 +1,44 @@
+[01] ~5 dtk  -> simpan sebagai suara/01.wav
+Temanku Dimas tidur di kelas setiap hari, dan aku orang pertama yang menertawakannya.
+
+[02] ~7 dtk  -> simpan sebagai suara/02.wav
+Namaku Raka, kelas 11 SMA. Dimas duduk di sebelahku, selalu masuk paling mepet, lalu jam pertama langsung terlelap.
+
+[03] ~6 dtk  -> simpan sebagai suara/03.wav
+5 hari seminggu, tanpa libur. Kepalanya jatuh ke meja bahkan sebelum guru selesai mengucap salam.
+
+[04] ~4 dtk  -> simpan sebagai suara/04.wav
+Aku mengejeknya di depan kelas. Tidur terus! Malas banget sih!
+
+[05] ~4 dtk  -> simpan sebagai suara/05.wav
+Dimas hanya tersenyum, lalu menguap, dan tidak menjelaskan apa pun.
+
+[06] ~3 dtk  -> simpan sebagai suara/06.wav
+Matanya sembap, tapi ia tetap tidak mengeluh.
+
+[07] ~4 dtk  -> simpan sebagai suara/07.wav
+Guru menegurnya, satu kelas ikut tertawa, dan aku makin MENJADI.
+
+[08] ~3 dtk  -> simpan sebagai suara/08.wav
+Kubilang ia pemalas, kubilang ia tukang tidur.
+
+[09] ~4 dtk  -> simpan sebagai suara/09.wav
+Sampai suatu pagi, aku datang jam 5 untuk piket.
+
+[10] ~4 dtk  -> simpan sebagai suara/10.wav
+Gerbang sekolah masih sepi, tapi lampu kantin sudah menyala.
+
+[11] ~4 dtk  -> simpan sebagai suara/11.wav
+Dimas ada di sana, mengangkat panci besar bersama ibunya, wajahnya berkeringat.
+
+[12] ~3 dtk  -> simpan sebagai suara/12.wav
+Kamu tahu HP yang tinggal 1 persen?
+
+[13] ~3 dtk  -> simpan sebagai suara/13.wav
+Layarnya masih menyala, tapi sebentar lagi mati.
+
+[14] ~4 dtk  -> simpan sebagai suara/14.wav
+Begitulah keadaan Dimas. Sejak jam setengah 5, tenaganya sudah terkuras.
+
+[15] ~6 dtk  -> simpan sebagai suara/15.wav
+Soto yang kumakan setiap istirahat, ternyata dimasak ibunya dan Dimas sejak jam 4 pagi.

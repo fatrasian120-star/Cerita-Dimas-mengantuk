@@ -1,0 +1,1657 @@
+{
+  "tts": "none",
+  "suara": "id-ID-ArdiNeural",
+  "bahasa": "id",
+  "musik": true,
+  "musik_bpm": 96,
+  "musik_vol": 0.38,
+  "tokoh": {
+    "hero": {
+      "kulit": "#f0c496",
+      "warna": "#ffffff",
+      "celana": "#6b7280",
+      "rambut": "#14110f",
+      "gayaRambut": "rapi",
+      "lengan": "pendek",
+      "kacamata": true,
+      "ransel": "#2f4f8f",
+      "dasi": "#c0392b"
+    },
+    "dimas": {
+      "kulit": "#a8703f",
+      "warna": "#e4e2d6",
+      "celana": "#5c6270",
+      "rambut": "#2b1c14",
+      "gayaRambut": "jambul",
+      "lengan": "pendek",
+      "kantungMata": true
+    },
+    "teman1": {
+      "kulit": "#e0a878",
+      "warna": "#f4f4f2",
+      "celana": "#6b7280",
+      "rambut": "#222222",
+      "gayaRambut": "pendek",
+      "lengan": "pendek"
+    },
+    "teman2": {
+      "kulit": "#c9905f",
+      "warna": "#f4f4f2",
+      "celana": "#6b7280",
+      "rambut": "#3a2a1c",
+      "gayaRambut": "jambul",
+      "lengan": "pendek"
+    },
+    "guru": {
+      "kulit": "#d9a47a",
+      "warna": "#3f6fae",
+      "celana": "#3b3b4a",
+      "rambut": "#1c1c1c",
+      "topi": "kerudung",
+      "warna_topi": "#2c4a7a",
+      "lengan": "panjang"
+    },
+    "ibu": {
+      "kulit": "#d49a6c",
+      "warna": "#c0504d",
+      "celana": "#4a3a30",
+      "rambut": "#222222",
+      "topi": "kerudung",
+      "warna_topi": "#f1e5c8",
+      "sarung": "coklat",
+      "lengan": "panjang"
+    }
+  },
+  "scenes": [
+    {
+      "narasi": "Temanku Dimas tidur di kelas setiap hari, dan aku orang pertama yang menertawakannya.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              1.0,
+              1.95,
+              2.9
+            ],
+            "target": [
+              0,
+              1.0,
+              0.2
+            ],
+            "fov": 38,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.55,
+              1.8,
+              2.2
+            ],
+            "target": [
+              0,
+              0.98,
+              0.2
+            ],
+            "fov": 32,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "dimas",
+          "x": 0.5,
+          "aksi": "kursi_tidur",
+          "hadap": 1,
+          "yaw": 0
+        },
+        {
+          "id": "teman2",
+          "x": -0.293,
+          "aksi": "kursi",
+          "hadap": 1,
+          "yaw": 0.5
+        }
+      ],
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "ZZZ...",
+          "warna": "biru",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.123,
+          "pada": "tidur"
+        }
+      ],
+      "durasi": 6.25,
+      "kt": [
+        0.1,
+        0.5,
+        0.89,
+        1.175,
+        1.32,
+        1.669,
+        2.04,
+        2.87,
+        3.45,
+        3.97,
+        4.39,
+        4.75,
+        5.028
+      ],
+      "ke": [
+        0.5,
+        0.89,
+        1.175,
+        1.32,
+        1.669,
+        2.04,
+        2.43,
+        3.18,
+        3.84,
+        4.39,
+        4.75,
+        5.028,
+        5.98
+      ]
+    },
+    {
+      "narasi": "Namaku Raka, kelas 11 SMA. Dimas duduk di sebelahku, selalu masuk paling mepet, lalu jam pertama langsung terlelap.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              1.2,
+              1.7,
+              6.4
+            ],
+            "target": [
+              -0.2,
+              1.1,
+              0
+            ],
+            "fov": 48,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.2,
+              1.5,
+              4.8
+            ],
+            "target": [
+              -0.4,
+              1.1,
+              0
+            ],
+            "fov": 44,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.103,
+          "aksi": "kursi",
+          "hadap": 1,
+          "yaw": 0.3
+        },
+        {
+          "id": "teman2",
+          "x": -0.293,
+          "aksi": "kursi",
+          "hadap": 1,
+          "yaw": 0.3
+        },
+        {
+          "id": "dimas",
+          "x": 1.2,
+          "z": 0.03,
+          "aksi": "jalan",
+          "jalan_ke": 0.5,
+          "mulai": 0.35,
+          "lama": 0.45,
+          "aksi_akhir": "kursi_tidur",
+          "ganti": 0.88,
+          "hadap": -1
+        }
+      ],
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "props": [
+        {
+          "jenis": "jam",
+          "x": 1.6,
+          "y": 2.9,
+          "z": -5.05,
+          "skala": 1.8,
+          "dari": [
+            6,
+            52
+          ],
+          "ke": [
+            7,
+            0
+          ],
+          "mulai": 0.2,
+          "lama": 0.7
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "RAKA, KELAS 11",
+          "warna": "kuning",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.082,
+          "pada": "Raka,"
+        },
+        {
+          "jenis": "chip",
+          "teks": "SMA",
+          "warna": "hijau",
+          "x": 0.5,
+          "y": 0.15,
+          "mulai": 0.244,
+          "pada": "SMA."
+        }
+      ],
+      "durasi": 8.43,
+      "kt": [
+        0.27,
+        0.81,
+        1.39,
+        2.0,
+        2.18,
+        2.99,
+        3.38,
+        3.61,
+        3.77,
+        4.62,
+        5.11,
+        5.413,
+        5.88,
+        6.29,
+        6.64,
+        6.91,
+        7.341,
+        7.66
+      ],
+      "ke": [
+        0.81,
+        1.07,
+        2.0,
+        2.18,
+        2.57,
+        3.38,
+        3.61,
+        3.77,
+        4.41,
+        5.11,
+        5.413,
+        5.74,
+        6.02,
+        6.64,
+        6.91,
+        7.341,
+        7.66,
+        8.19
+      ]
+    },
+    {
+      "narasi": "5 hari seminggu, tanpa libur. Kepalanya jatuh ke meja bahkan sebelum guru selesai mengucap salam.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.9,
+              1.4,
+              3.6
+            ],
+            "target": [
+              -0.3,
+              1.1,
+              0
+            ],
+            "fov": 38,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.4,
+              1.3,
+              3.0
+            ],
+            "target": [
+              -0.3,
+              1.1,
+              0
+            ],
+            "fov": 34,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.103,
+          "aksi": "kursi_lelah",
+          "hadap": 1,
+          "yaw": 0.6
+        },
+        {
+          "id": "dimas",
+          "x": 0.5,
+          "aksi": "kursi_tidur",
+          "hadap": 1,
+          "yaw": 0
+        }
+      ],
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "kartu": [
+        {
+          "jenis": "starburst",
+          "teks": "5 HARI",
+          "sub": "seminggu, tanpa libur",
+          "x": 0.78,
+          "y": 0.2,
+          "mulai": 0.016,
+          "rot": -5,
+          "pada": "5"
+        }
+      ],
+      "durasi": 7.495,
+      "kt": [
+        0.24,
+        0.543,
+        1.11,
+        2.23,
+        2.61,
+        3.67,
+        4.18,
+        4.52,
+        4.8,
+        5.07,
+        5.358,
+        5.87,
+        6.15,
+        6.61,
+        6.96
+      ],
+      "ke": [
+        0.543,
+        1.11,
+        1.82,
+        2.61,
+        3.08,
+        4.18,
+        4.52,
+        4.8,
+        5.07,
+        5.358,
+        5.87,
+        6.15,
+        6.61,
+        6.96,
+        7.31
+      ]
+    },
+    {
+      "narasi": "Aku mengejeknya di depan kelas. \"Tidur terus! Malas banget sih!\"",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.5,
+              1.3,
+              2.1
+            ],
+            "target": [
+              -1.15,
+              1.15,
+              0
+            ],
+            "fov": 34,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.75,
+              1.25,
+              1.7
+            ],
+            "target": [
+              -1.15,
+              1.17,
+              0
+            ],
+            "fov": 30,
+            "aper": 0.5
+          }
+        ]
+      },
+      "fokus": "pengejek",
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.103,
+          "aksi": "kursi_ejek",
+          "hadap": 1,
+          "yaw": 0.7
+        },
+        {
+          "id": "dimas",
+          "x": 0.5,
+          "aksi": "kursi_tidur",
+          "hadap": 1,
+          "yaw": 0
+        },
+        {
+          "id": "teman2",
+          "x": -0.293,
+          "aksi": "kursi_tawa",
+          "hadap": 1,
+          "yaw": 0.6
+        }
+      ],
+      "bubble": {
+        "oleh": "hero",
+        "teks": "\"Tidur terus! Malas banget sih!\"",
+        "mulai": 0.3
+      },
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "durasi": 4.545,
+      "kt": [
+        0.185,
+        0.475,
+        1.135,
+        1.395,
+        1.694,
+        2.355,
+        2.785,
+        3.345,
+        3.695,
+        4.075
+      ],
+      "ke": [
+        0.475,
+        1.135,
+        1.395,
+        1.694,
+        2.035,
+        2.785,
+        3.215,
+        3.695,
+        4.075,
+        4.335
+      ]
+    },
+    {
+      "narasi": "Dimas hanya tersenyum, lalu menguap, dan tidak menjelaskan apa pun.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.45,
+              1.3,
+              2.5
+            ],
+            "target": [
+              0,
+              1.2,
+              0.1
+            ],
+            "fov": 32,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.25,
+              1.28,
+              2.0
+            ],
+            "target": [
+              0,
+              1.2,
+              0.1
+            ],
+            "fov": 28,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "dimas",
+          "x": 0.5,
+          "aksi": "kursi_menguap",
+          "hadap": 1,
+          "yaw": 0
+        }
+      ],
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "durasi": 4.27,
+      "kt": [
+        0.21,
+        0.53,
+        0.93,
+        1.48,
+        1.761,
+        2.46,
+        2.7,
+        3.0,
+        3.43,
+        3.91
+      ],
+      "ke": [
+        0.53,
+        0.93,
+        1.48,
+        1.761,
+        2.26,
+        2.7,
+        3.0,
+        3.43,
+        3.79,
+        4.07
+      ]
+    },
+    {
+      "narasi": "Matanya sembap, tapi ia tetap tidak mengeluh.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.4,
+              1.3,
+              2.2
+            ],
+            "target": [
+              0,
+              1.15,
+              0.1
+            ],
+            "fov": 30,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.2,
+              1.28,
+              1.9
+            ],
+            "target": [
+              0,
+              1.15,
+              0.1
+            ],
+            "fov": 26,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "dimas",
+          "x": 0.5,
+          "aksi": "kursi_lelah",
+          "hadap": 1,
+          "yaw": 0
+        }
+      ],
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "MATA SEMBAP",
+          "warna": "biru",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.164,
+          "pada": "sembap"
+        }
+      ],
+      "durasi": 2.925,
+      "kt": [
+        0.2,
+        0.6,
+        1.3,
+        1.49,
+        1.88,
+        2.12,
+        2.3
+      ],
+      "ke": [
+        0.6,
+        0.95,
+        1.49,
+        1.88,
+        2.12,
+        2.3,
+        2.74
+      ]
+    },
+    {
+      "narasi": "Guru menegurnya, satu kelas ikut tertawa, dan aku makin MENJADI.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -1.9,
+              1.65,
+              3.6
+            ],
+            "target": [
+              0.15,
+              1.3,
+              0.5
+            ],
+            "fov": 52,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              -1.2,
+              1.55,
+              3.0
+            ],
+            "target": [
+              0.25,
+              1.3,
+              0.5
+            ],
+            "fov": 48,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "guru",
+          "x": 0.7069,
+          "z": 1.25,
+          "aksi": "tunjuk",
+          "hadap": -1,
+          "yaw": 3.14
+        },
+        {
+          "id": "dimas",
+          "x": 0.5,
+          "aksi": "kursi_tidur",
+          "hadap": 1,
+          "yaw": 0
+        },
+        {
+          "id": "teman1",
+          "x": 0.897,
+          "aksi": "kursi_tawa",
+          "hadap": 1,
+          "yaw": -0.4
+        },
+        {
+          "id": "hero",
+          "x": 0.103,
+          "aksi": "kursi_tawa",
+          "hadap": 1,
+          "yaw": 0.8
+        },
+        {
+          "id": "teman2",
+          "x": -0.293,
+          "aksi": "kursi_tawa",
+          "hadap": 1,
+          "yaw": 0.5
+        }
+      ],
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "DITEGUR GURU",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.013,
+          "pada": "Guru"
+        }
+      ],
+      "durasi": 4.89,
+      "kt": [
+        0.185,
+        0.635,
+        1.345,
+        1.705,
+        2.115,
+        2.435,
+        3.125,
+        3.335,
+        3.675,
+        4.025
+      ],
+      "ke": [
+        0.635,
+        1.345,
+        1.705,
+        2.115,
+        2.435,
+        2.975,
+        3.335,
+        3.525,
+        4.025,
+        4.705
+      ]
+    },
+    {
+      "narasi": "Kubilang ia pemalas, kubilang ia tukang tidur.",
+      "set": "kelas",
+      "kamera": {
+        "orbit": {
+          "c": [
+            0,
+            0,
+            0
+          ],
+          "r": 3.2,
+          "h": 1.35,
+          "a0": 155,
+          "a1": 200,
+          "t0": [
+            -0.5,
+            1.15,
+            0
+          ],
+          "fov": 40,
+          "aper": 0.5
+        }
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.103,
+          "aksi": "kursi_ejek",
+          "hadap": 1,
+          "yaw": 0.7
+        },
+        {
+          "id": "dimas",
+          "x": 0.5,
+          "aksi": "kursi_tidur",
+          "hadap": 1,
+          "yaw": 0
+        },
+        {
+          "id": "teman2",
+          "x": -0.293,
+          "aksi": "kursi_tawa",
+          "hadap": 1,
+          "yaw": 0.5
+        }
+      ],
+      "dunia": "kelas",
+      "waktu": "pagi",
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "PEMALAS",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.25,
+          "pada": "pemalas,"
+        },
+        {
+          "jenis": "chip",
+          "teks": "TUKANG TIDUR",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.15,
+          "mulai": 0.704,
+          "pada": "tukang"
+        }
+      ],
+      "durasi": 3.345,
+      "kt": [
+        0.185,
+        0.745,
+        0.955,
+        1.735,
+        2.196,
+        2.475,
+        2.905
+      ],
+      "ke": [
+        0.745,
+        0.955,
+        1.525,
+        2.196,
+        2.475,
+        2.905,
+        3.165
+      ]
+    },
+    {
+      "narasi": "Sampai suatu pagi, aku datang jam 5 untuk piket.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -5.0,
+              1.45,
+              11.2
+            ],
+            "target": [
+              -4.2,
+              1.3,
+              4.8
+            ],
+            "fov": 44,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              -2.6,
+              1.5,
+              10.6
+            ],
+            "target": [
+              -2.0,
+              1.4,
+              4.6
+            ],
+            "fov": 42,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": -1.0862,
+          "z": 4.8,
+          "aksi": "jalan",
+          "jalan_ke": -0.0517,
+          "mulai": 0,
+          "lama": 1.0,
+          "hadap": 1
+        }
+      ],
+      "dunia": "halaman",
+      "waktu": "subuh",
+      "props": [
+        {
+          "jenis": "papanw",
+          "x": 0,
+          "y": 3.78,
+          "z": 3.2,
+          "w": 3.8,
+          "h": 0.5,
+          "teks": "SMA HARAPAN BANGSA",
+          "bg": "#1f4e8c",
+          "fs": 0.56
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "05.00 PAGI",
+          "warna": "biru",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.663,
+          "pada": "5"
+        }
+      ],
+      "durasi": 3.475,
+      "kt": [
+        0.18,
+        0.56,
+        1.058,
+        1.66,
+        2.02,
+        2.28,
+        2.423,
+        2.66,
+        3.01
+      ],
+      "ke": [
+        0.56,
+        1.058,
+        1.42,
+        2.02,
+        2.28,
+        2.423,
+        2.66,
+        2.89,
+        3.27
+      ]
+    },
+    {
+      "narasi": "Gerbang sekolah masih sepi, tapi lampu kantin sudah menyala.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.2,
+              1.55,
+              5.6
+            ],
+            "target": [
+              -1,
+              1.7,
+              -6
+            ],
+            "fov": 44,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.9,
+              1.55,
+              3.2
+            ],
+            "target": [
+              -1,
+              1.6,
+              -6
+            ],
+            "fov": 42,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.1552,
+          "z": 0.2,
+          "aksi": "diam",
+          "hadap": 1,
+          "yaw": 3.14
+        }
+      ],
+      "dunia": "halaman",
+      "waktu": "subuh",
+      "props": [
+        {
+          "jenis": "papanw",
+          "x": 0,
+          "y": 3.78,
+          "z": 3.2,
+          "w": 3.8,
+          "h": 0.5,
+          "teks": "SMA HARAPAN BANGSA",
+          "bg": "#1f4e8c",
+          "fs": 0.56
+        }
+      ],
+      "durasi": 3.58,
+      "kt": [
+        0.205,
+        0.555,
+        0.955,
+        1.325,
+        1.755,
+        1.995,
+        2.375,
+        2.605,
+        2.937
+      ],
+      "ke": [
+        0.555,
+        0.955,
+        1.195,
+        1.515,
+        1.865,
+        2.375,
+        2.605,
+        2.937,
+        3.385
+      ]
+    },
+    {
+      "narasi": "Dimas ada di sana, mengangkat panci besar bersama ibunya, wajahnya berkeringat.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -1.8,
+              1.4,
+              -3.2
+            ],
+            "target": [
+              -1.2,
+              1.15,
+              -6.9
+            ],
+            "fov": 38,
+            "aper": 0.5
+          },
+          {
+            "t": 0.4,
+            "pos": [
+              0.2,
+              1.4,
+              -3.2
+            ],
+            "target": [
+              0.8,
+              1.15,
+              -6.9
+            ],
+            "fov": 38,
+            "aper": 0.5
+          },
+          {
+            "t": 0.8,
+            "pos": [
+              2.4,
+              1.45,
+              -3.2
+            ],
+            "target": [
+              3.0,
+              1.2,
+              -6.9
+            ],
+            "fov": 38,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              2.7,
+              1.45,
+              -3.2
+            ],
+            "target": [
+              3.2,
+              1.2,
+              -6.9
+            ],
+            "fov": 36,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "dimas",
+          "x": 0.0172,
+          "z": -6.9,
+          "aksi": "bawa",
+          "jalan_ke": 1.5,
+          "mulai": 0,
+          "lama": 0.8,
+          "aksi_akhir": "masak",
+          "ganti": 0.84,
+          "hadap": 1,
+          "yaw": 0
+        },
+        {
+          "id": "ibu",
+          "x": 0.7069,
+          "z": -6.9,
+          "aksi": "jalan",
+          "jalan_ke": 2.1034,
+          "mulai": 0,
+          "lama": 0.75,
+          "aksi_akhir": "masak",
+          "ganti": 0.8,
+          "hadap": 1
+        }
+      ],
+      "dunia": "halaman",
+      "waktu": "subuh",
+      "props": [
+        {
+          "jenis": "panci",
+          "x": -1.4,
+          "y": 0.72,
+          "z": -6.46,
+          "skala": 0.62,
+          "rute": [
+            [
+              0,
+              -1.4,
+              0.72,
+              -6.46
+            ],
+            [
+              0.8,
+              2.9,
+              0.72,
+              -6.46
+            ],
+            [
+              0.9,
+              2.95,
+              1.1,
+              -6.13
+            ],
+            [
+              1,
+              2.95,
+              1.1,
+              -6.13
+            ]
+          ],
+          "tutup": false
+        }
+      ],
+      "durasi": 5.06,
+      "kt": [
+        0.195,
+        0.505,
+        0.805,
+        0.875,
+        1.555,
+        1.945,
+        2.351,
+        2.745,
+        3.147,
+        3.835,
+        4.205
+      ],
+      "ke": [
+        0.505,
+        0.805,
+        0.875,
+        1.225,
+        1.945,
+        2.351,
+        2.745,
+        3.147,
+        3.615,
+        4.205,
+        4.865
+      ]
+    },
+    {
+      "narasi": "Kamu tahu HP yang tinggal 1 persen?",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.15,
+              1.55,
+              1.5
+            ],
+            "target": [
+              0,
+              1.5,
+              -0.9
+            ],
+            "fov": 34,
+            "aper": 0.9
+          },
+          {
+            "t": 1,
+            "pos": [
+              0,
+              1.52,
+              0.9
+            ],
+            "target": [
+              0,
+              1.5,
+              -0.9
+            ],
+            "fov": 30,
+            "aper": 0.9
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.1897,
+          "z": -3.0,
+          "aksi": "pikir",
+          "hadap": 1,
+          "yaw": 0.5
+        },
+        {
+          "id": "dimas",
+          "x": 0.8448,
+          "z": -3.6,
+          "aksi": "bawa",
+          "hadap": -1,
+          "yaw": -0.3
+        }
+      ],
+      "dunia": "halaman",
+      "waktu": "subuh",
+      "props": [
+        {
+          "jenis": "hp",
+          "x": 0,
+          "y": 1.5,
+          "z": -0.9,
+          "skala": 0.95
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "HP TINGGAL 1%",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.613,
+          "pada": "1"
+        }
+      ],
+      "durasi": 2.325,
+      "kt": [
+        0.195,
+        0.465,
+        0.829,
+        1.011,
+        1.255,
+        1.545,
+        1.755
+      ],
+      "ke": [
+        0.465,
+        0.829,
+        1.011,
+        1.255,
+        1.545,
+        1.755,
+        2.145
+      ]
+    },
+    {
+      "narasi": "Layarnya masih menyala, tapi sebentar lagi mati.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              2.2,
+              2.15,
+              -2.0
+            ],
+            "target": [
+              2.95,
+              1.4,
+              -6.2
+            ],
+            "fov": 36,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              2.9,
+              2.0,
+              -2.9
+            ],
+            "target": [
+              3.0,
+              1.45,
+              -6.2
+            ],
+            "fov": 33,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "dimas",
+          "x": 1.4931,
+          "z": -6.55,
+          "aksi": "masak",
+          "hadap": 1,
+          "yaw": 0
+        }
+      ],
+      "dunia": "halaman",
+      "waktu": "subuh",
+      "props": [
+        {
+          "jenis": "panci",
+          "x": 2.95,
+          "y": 1.1,
+          "z": -6.13,
+          "skala": 0.62,
+          "tutup": false
+        },
+        {
+          "jenis": "uap",
+          "x": 4.72,
+          "y": 1.38,
+          "z": -6.13,
+          "skala": 1.1
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "MASIH MENYALA",
+          "warna": "hijau",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.235,
+          "pada": "menyala,"
+        }
+      ],
+      "durasi": 3.315,
+      "kt": [
+        0.18,
+        0.67,
+        0.898,
+        1.62,
+        2.05,
+        2.45,
+        3.02
+      ],
+      "ke": [
+        0.67,
+        0.898,
+        1.32,
+        2.05,
+        2.45,
+        2.9,
+        3.14
+      ]
+    },
+    {
+      "narasi": "Begitulah keadaan Dimas. Sejak jam setengah 5, tenaganya sudah terkuras.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.6,
+              2.2,
+              -1.0
+            ],
+            "target": [
+              3.4,
+              1.35,
+              -6.2
+            ],
+            "fov": 44,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              2.0,
+              2.1,
+              -2.2
+            ],
+            "target": [
+              3.6,
+              1.35,
+              -6.2
+            ],
+            "fov": 40,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "dimas",
+          "x": 1.4931,
+          "z": -6.55,
+          "aksi": "masak",
+          "hadap": 1,
+          "yaw": 0.2
+        },
+        {
+          "id": "ibu",
+          "x": 2.1034,
+          "z": -6.55,
+          "aksi": "masak",
+          "hadap": 1,
+          "yaw": -0.2
+        }
+      ],
+      "dunia": "halaman",
+      "waktu": "subuh",
+      "props": [
+        {
+          "jenis": "panci",
+          "x": 2.95,
+          "y": 1.1,
+          "z": -6.13,
+          "skala": 0.62,
+          "tutup": false
+        },
+        {
+          "jenis": "uap",
+          "x": 4.72,
+          "y": 1.38,
+          "z": -6.13,
+          "skala": 1.1
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "starburst",
+          "teks": "04.30",
+          "sub": "mulai membantu ibu",
+          "x": 0.26,
+          "y": 0.2,
+          "mulai": 0.482,
+          "rot": -5,
+          "pada": "setengah"
+        }
+      ],
+      "durasi": 5.13,
+      "kt": [
+        0.175,
+        0.725,
+        1.415,
+        2.015,
+        2.315,
+        2.592,
+        3.114,
+        3.575,
+        4.255,
+        4.455
+      ],
+      "ke": [
+        0.725,
+        1.415,
+        1.665,
+        2.315,
+        2.592,
+        3.114,
+        3.325,
+        4.255,
+        4.455,
+        4.985
+      ]
+    },
+    {
+      "narasi": "Soto yang kumakan setiap istirahat, ternyata dimasak ibunya dan Dimas sejak jam 4 pagi.",
+      "set": "kelas",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.5,
+              2.4,
+              2.0
+            ],
+            "target": [
+              1.0,
+              0.95,
+              -3.0
+            ],
+            "fov": 58,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              1.3,
+              1.4,
+              -0.2
+            ],
+            "target": [
+              2.7,
+              1.15,
+              -2.5
+            ],
+            "fov": 36,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 1.431,
+          "z": -2.35,
+          "aksi": "makan",
+          "hadap": 1,
+          "yaw": 0.0
+        },
+        {
+          "id": "dimas",
+          "x": 1.4931,
+          "z": -6.55,
+          "aksi": "masak",
+          "hadap": 1,
+          "yaw": 0.2
+        },
+        {
+          "id": "ibu",
+          "x": 2.1034,
+          "z": -6.55,
+          "aksi": "masak",
+          "hadap": 1,
+          "yaw": -0.2
+        }
+      ],
+      "efek": "kilat",
+      "dunia": "kantin",
+      "waktu": "siang",
+      "props": [
+        {
+          "jenis": "mangkok",
+          "x": 2.78,
+          "y": 0.83,
+          "z": -1.97,
+          "skala": 1.5
+        },
+        {
+          "jenis": "papanw",
+          "x": 3.9,
+          "y": 2.72,
+          "z": -3.62,
+          "w": 2.6,
+          "h": 0.55,
+          "teks": "WARUNG SOTO BU SARI",
+          "bg": "#b3261e",
+          "fs": 0.5
+        },
+        {
+          "jenis": "panci",
+          "x": 2.95,
+          "y": 1.1,
+          "z": -6.13,
+          "skala": 0.62,
+          "tutup": false
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "starburst",
+          "teks": "JAM 4 PAGI",
+          "sub": "ibu Dimas mulai masak",
+          "x": 0.5,
+          "y": 0.18,
+          "mulai": 0.823,
+          "rot": -5,
+          "pada": "4"
+        }
+      ],
+      "durasi": 5.313,
+      "kt": [
+        0.145,
+        0.395,
+        0.655,
+        0.915,
+        1.455,
+        2.195,
+        2.565,
+        2.975,
+        3.425,
+        3.625,
+        4.005,
+        4.235,
+        4.495,
+        4.735
+      ],
+      "ke": [
+        0.395,
+        0.655,
+        0.915,
+        1.455,
+        1.915,
+        2.565,
+        2.975,
+        3.425,
+        3.625,
+        4.005,
+        4.235,
+        4.495,
+        4.605,
+        5.115
+      ]
+    }
+  ],
+  "voice": "suara/voice.mp3"
+}

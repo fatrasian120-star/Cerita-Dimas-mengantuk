@@ -1,0 +1,81 @@
+{
+  "mode": "satu-file",
+  "scenes": [
+    {
+      "i": 1,
+      "file": "voice.mp3",
+      "durasi": 6.252
+    },
+    {
+      "i": 2,
+      "file": "voice.mp3",
+      "durasi": 8.432
+    },
+    {
+      "i": 3,
+      "file": "voice.mp3",
+      "durasi": 5.928
+    },
+    {
+      "i": 4,
+      "file": "voice.mp3",
+      "durasi": 3.761
+    },
+    {
+      "i": 5,
+      "file": "voice.mp3",
+      "durasi": 4.707
+    },
+    {
+      "i": 6,
+      "file": "voice.mp3",
+      "durasi": 3.035
+    },
+    {
+      "i": 7,
+      "file": "voice.mp3",
+      "durasi": 5.076
+    },
+    {
+      "i": 8,
+      "file": "voice.mp3",
+      "durasi": 3.245
+    },
+    {
+      "i": 9,
+      "file": "voice.mp3",
+      "durasi": 3.255
+    },
+    {
+      "i": 10,
+      "file": "voice.mp3",
+      "durasi": 5.518
+    },
+    {
+      "i": 11,
+      "file": "voice.mp3",
+      "durasi": 3.725
+    },
+    {
+      "i": 12,
+      "file": "voice.mp3",
+      "durasi": 3.657
+    },
+    {
+      "i": 13,
+      "file": "voice.mp3",
+      "durasi": 3.321
+    },
+    {
+      "i": 14,
+      "file": "voice.mp3",
+      "durasi": 3.444
+    },
+    {
+      "i": 15,
+      "file": "voice.mp3",
+      "durasi": 6.994
+    }
+  ],
+  "total": 70.35
+}

@@ -1,0 +1,1129 @@
+{
+  "tts": "auto",
+  "suara": "id-ID-ArdiNeural",
+  "bahasa": "id",
+  "musik": true,
+  "musik_bpm": 84,
+  "musik_vol": 0.4,
+  "tokoh": {
+    "hero": {
+      "kulit": "#c08a5e",
+      "warna": "#9a8a56",
+      "celana": "#3a2f26",
+      "rambut": "#e8e8e8",
+      "gayaRambut": "rapi",
+      "topi": "caping",
+      "kumis": true,
+      "jenggot": false,
+      "lengan": "panjang"
+    },
+    "pengejek": {
+      "kulit": "#d49a6c",
+      "warna": "#2f7f8f",
+      "celana": "#2c3e50",
+      "rambut": "#1f1f1f",
+      "gayaRambut": "pendek",
+      "kumis": true,
+      "lengan": "pendek"
+    },
+    "warga1": {
+      "kulit": "#e0a878",
+      "warna": "#d9577a",
+      "celana": "#3a2f40",
+      "rambut": "#222222",
+      "topi": "kerudung",
+      "warna_topi": "#3f9c6a",
+      "sarung": "coklat",
+      "lengan": "panjang"
+    },
+    "warga2": {
+      "kulit": "#c98d5e",
+      "warna": "#4a6fa5",
+      "celana": "#3d3a45",
+      "rambut": "#1b1b1b",
+      "gayaRambut": "pendek",
+      "topi": "caping",
+      "kemeja": "kotak",
+      "kumis": true,
+      "lengan": "pendek"
+    }
+  },
+  "scenes": [
+    {
+      "narasi": "Aku menjual kambingku hanya untuk membeli bibit pohon beringin.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.9,
+              1.45,
+              5.0
+            ],
+            "target": [
+              0.1,
+              1.1,
+              0
+            ],
+            "fov": 44,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.3,
+              1.4,
+              4.0
+            ],
+            "target": [
+              0.15,
+              1.1,
+              0
+            ],
+            "fov": 40,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.3,
+          "aksi": "bicara",
+          "hadap": 1,
+          "yaw": 0.5
+        },
+        {
+          "id": "warga2",
+          "x": 0.58,
+          "aksi": "diam",
+          "jalan_ke": 0.8,
+          "mulai": 0.35,
+          "lama": 0.7,
+          "hadap": 1,
+          "yaw": -1.2
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "kering",
+      "props": [
+        {
+          "jenis": "kambing",
+          "dari": [
+            0.55,
+            0.55
+          ],
+          "ke": [
+            1.05,
+            0.55
+          ],
+          "yaw": 1.5,
+          "mulai": 0.35,
+          "lama": 0.6
+        },
+        {
+          "jenis": "bibit",
+          "x": -0.55,
+          "z": 0.25,
+          "mulai": 0.55,
+          "tumbuh": true,
+          "tumbuh_mulai": 0.55
+        }
+      ]
+    },
+    {
+      "narasi": "Namaku Sadiman, warga Wonogiri.",
+      "set": "bukit",
+      "kamera": {
+        "orbit": {
+          "c": [
+            0,
+            0,
+            0
+          ],
+          "r": 4.6,
+          "h": 1.5,
+          "a0": 165,
+          "a1": 200,
+          "t0": [
+            0,
+            1.25,
+            0
+          ],
+          "fov": 40,
+          "aper": 0.5,
+          "t1": [
+            -0.05,
+            1.3,
+            -0.2
+          ]
+        }
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.42,
+          "aksi": "salam",
+          "hadap": 1,
+          "z": 0
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "kering",
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "MBAH SADIMAN",
+          "warna": "kuning",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.1,
+          "pada": "Sadiman,"
+        },
+        {
+          "jenis": "chip",
+          "teks": "Wonogiri",
+          "warna": "hijau",
+          "x": 0.5,
+          "y": 0.15,
+          "mulai": 0.5,
+          "pada": "Wonogiri."
+        }
+      ]
+    },
+    {
+      "narasi": "Dulu bukit di desaku hijau dan penuh mata air,",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0.9,
+              1.5,
+              4.6
+            ],
+            "target": [
+              -0.7,
+              0.9,
+              -1.2
+            ],
+            "fov": 44,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.2,
+              1.4,
+              3.6
+            ],
+            "target": [
+              -0.8,
+              0.8,
+              -1.2
+            ],
+            "fov": 40,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.7,
+          "aksi": "tunjuk",
+          "hadap": -1,
+          "yaw": 2.7
+        }
+      ],
+      "dunia": "bukit-hijau",
+      "waktu": "pagi",
+      "props": [
+        {
+          "jenis": "mataair",
+          "mulai": 0,
+          "naik": 0.2
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "MATA AIR",
+          "warna": "hijau",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.2,
+          "pada": "mata"
+        }
+      ]
+    },
+    {
+      "narasi": "tapi kebakaran hutan dan penebangan liar membuatnya gundul dan kering.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -1.2,
+              1.5,
+              4.9
+            ],
+            "target": [
+              0,
+              1.0,
+              -2
+            ],
+            "fov": 44,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.7,
+              1.4,
+              4.2
+            ],
+            "target": [
+              0,
+              1.0,
+              -2
+            ],
+            "fov": 40,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.62,
+          "aksi": "sedih",
+          "hadap": -1,
+          "yaw": 2.8
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "kering",
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "KEBAKARAN HUTAN",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.05,
+          "pada": "kebakaran"
+        },
+        {
+          "jenis": "chip",
+          "teks": "PENEBANGAN LIAR",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.15,
+          "mulai": 0.4,
+          "pada": "penebangan"
+        }
+      ]
+    },
+    {
+      "narasi": "Tahun 1996, aku mulai menanam.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              1.7,
+              0.95,
+              3.9
+            ],
+            "target": [
+              -0.2,
+              0.5,
+              0.1
+            ],
+            "fov": 42,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              1.3,
+              0.95,
+              3.4
+            ],
+            "target": [
+              -0.2,
+              0.5,
+              0.1
+            ],
+            "fov": 38,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.36,
+          "aksi": "tanam",
+          "hadap": 1,
+          "yaw": 1.35,
+          "z": 0
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "subuh",
+      "props": [
+        {
+          "jenis": "bibit",
+          "x": 0.14,
+          "z": 0.12,
+          "tumbuh": true,
+          "tumbuh_mulai": 0.5,
+          "skala": 1.2
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "starburst",
+          "teks": "1996",
+          "sub": "mulai menanam",
+          "x": 0.7,
+          "y": 0.2,
+          "mulai": 0.1,
+          "rot": -5,
+          "pada": "1996,"
+        }
+      ]
+    },
+    {
+      "narasi": "Kang Darman tertawa lepas. \"Kambing ditukar pohon? Mbah sudah gila!\"",
+      "set": "bukit",
+      "kamera": "dekat",
+      "fokus": "pengejek",
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.22,
+          "aksi": "diam",
+          "hadap": 1,
+          "yaw": 0.6
+        },
+        {
+          "id": "pengejek",
+          "x": 0.62,
+          "aksi": "tertawa",
+          "hadap": -1,
+          "yaw": -0.6
+        }
+      ],
+      "bubble": {
+        "oleh": "pengejek",
+        "teks": "\"Kambing ditukar pohon? Mbah sudah gila!\"",
+        "mulai": 0.3
+      },
+      "dunia": "bukit",
+      "waktu": "kering"
+    },
+    {
+      "narasi": "Aku tidak membantah. Aku cuma membawa bibit ke bukit, satu per satu, tanpa dibayar siapa pun.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.4,
+              1.25,
+              3.9
+            ],
+            "target": [
+              -0.8,
+              1.0,
+              0
+            ],
+            "fov": 40,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              1.1,
+              1.3,
+              3.6
+            ],
+            "target": [
+              0.9,
+              1.0,
+              0
+            ],
+            "fov": 38,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.2,
+          "aksi": "keranjang",
+          "jalan_ke": 0.85,
+          "mulai": 0,
+          "lama": 0.9,
+          "hadap": 1
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "bibit",
+          "x": -0.55,
+          "z": 0.3,
+          "skala": 0.9
+        },
+        {
+          "jenis": "bibit",
+          "x": 0.15,
+          "z": 0.1,
+          "skala": 0.9
+        },
+        {
+          "jenis": "bibit",
+          "x": 0.95,
+          "z": 0.35,
+          "skala": 0.9
+        }
+      ]
+    },
+    {
+      "narasi": "Orang-orang berbisik, katanya pohon itu rumah makhluk halus.",
+      "set": "bukit",
+      "kamera": {
+        "orbit": {
+          "c": [
+            0,
+            0,
+            0
+          ],
+          "r": 4.3,
+          "h": 1.45,
+          "a0": 172,
+          "a1": 203,
+          "t0": [
+            0,
+            1.2,
+            0
+          ],
+          "fov": 40,
+          "aper": 0.5
+        }
+      },
+      "aktor": [
+        {
+          "id": "warga1",
+          "x": 0.28,
+          "aksi": "pikir",
+          "hadap": 1,
+          "yaw": 0.7,
+          "noleh": {
+            "mulai": 0.3
+          }
+        },
+        {
+          "id": "warga2",
+          "x": 0.7,
+          "aksi": "diam",
+          "hadap": -1,
+          "yaw": -0.7,
+          "geleng": {
+            "mulai": 0.35
+          }
+        },
+        {
+          "id": "hero",
+          "x": 0.5,
+          "z": -0.7,
+          "aksi": "tanam",
+          "hadap": 1,
+          "yaw": 0
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "bibit",
+          "x": 0.0,
+          "z": -0.2,
+          "skala": 1.0
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "RUMAH MAKHLUK HALUS?",
+          "warna": "ungu",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.1,
+          "pada": "makhluk"
+        }
+      ]
+    },
+    {
+      "narasi": "Kemarau datang, sebagian bibitku mati, dan Kang Darman tertawa makin KERAS.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              1.15,
+              4.4
+            ],
+            "target": [
+              0,
+              0.85,
+              0
+            ],
+            "fov": 40,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.5,
+              1.0,
+              3.5
+            ],
+            "target": [
+              0.2,
+              0.8,
+              0
+            ],
+            "fov": 36,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.26,
+          "aksi": "sedih",
+          "hadap": 1,
+          "yaw": 0.7
+        },
+        {
+          "id": "pengejek",
+          "x": 0.76,
+          "aksi": "tertawa",
+          "hadap": -1,
+          "yaw": -0.7
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "kering",
+      "props": [
+        {
+          "jenis": "bibit",
+          "x": 0.0,
+          "z": 0.25,
+          "skala": 1.4,
+          "layu": true,
+          "layu_mulai": 0.05
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "KEMARAU",
+          "warna": "merah",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.05,
+          "pada": "Kemarau"
+        }
+      ]
+    },
+    {
+      "narasi": "Aku menanam lagi, dan lagi, tahun demi tahun.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              1.9,
+              6.4
+            ],
+            "target": [
+              0,
+              1.6,
+              -1
+            ],
+            "fov": 46,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0,
+              2.2,
+              7.2
+            ],
+            "target": [
+              0,
+              1.7,
+              -1
+            ],
+            "fov": 46,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.5,
+          "aksi": "tanam",
+          "hadap": 1,
+          "yaw": 0,
+          "z": 1.2
+        }
+      ],
+      "dunia": "bukit",
+      "waktu": "senja",
+      "props": [
+        {
+          "jenis": "beringin",
+          "pohon": [
+            [
+              -2.3,
+              -1.0,
+              0.9,
+              0.05,
+              0.45
+            ],
+            [
+              2.2,
+              -0.6,
+              1.0,
+              0.12,
+              0.55
+            ],
+            [
+              -0.7,
+              -1.7,
+              0.8,
+              0.22,
+              0.6
+            ],
+            [
+              0.9,
+              -1.6,
+              0.95,
+              0.3,
+              0.75
+            ],
+            [
+              -3.4,
+              0.4,
+              1.05,
+              0.4,
+              0.85
+            ],
+            [
+              3.5,
+              0.9,
+              1.1,
+              0.5,
+              0.95
+            ]
+          ]
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "TAHUN DEMI TAHUN",
+          "warna": "hijau",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.4,
+          "pada": "tahun"
+        }
+      ]
+    },
+    {
+      "narasi": "Kamu tahu spons di dapur? Waktu basah, ia menyerap air, lalu meneteskannya pelan-pelan.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.2,
+              1.45,
+              4.4
+            ],
+            "target": [
+              -0.2,
+              1.2,
+              0.3
+            ],
+            "fov": 40,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              -0.2,
+              1.4,
+              3.7
+            ],
+            "target": [
+              -0.15,
+              1.2,
+              0.3
+            ],
+            "fov": 38,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.3,
+          "aksi": "pikir",
+          "hadap": 1,
+          "yaw": 0.5,
+          "aksi_akhir": "tunjuk",
+          "ganti": 0.4
+        }
+      ],
+      "dunia": "bukit-hijau",
+      "waktu": "pagi",
+      "props": [
+        {
+          "jenis": "spons",
+          "x": 0.15,
+          "y": 1.2,
+          "z": 0.3,
+          "skala": 0.9,
+          "peras_mulai": 0.5,
+          "piso": 0.1
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "SPONS DAPUR",
+          "warna": "kuning",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.05,
+          "pada": "spons"
+        }
+      ]
+    },
+    {
+      "narasi": "Akar beringin sama saja. Hujan diserap tanah, lalu keluar perlahan sebagai mata air.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.7,
+              1.4,
+              5.1
+            ],
+            "target": [
+              0,
+              1.7,
+              -1
+            ],
+            "fov": 42,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.5,
+              1.55,
+              4.2
+            ],
+            "target": [
+              0,
+              1.5,
+              -1
+            ],
+            "fov": 40,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.3,
+          "aksi": "tunjuk",
+          "hadap": 1,
+          "yaw": 0.5
+        }
+      ],
+      "dunia": "bukit-hijau",
+      "waktu": "pagi",
+      "props": [
+        {
+          "jenis": "beringin",
+          "pohon": [
+            [
+              1.0,
+              -1.5,
+              0.62,
+              0,
+              0.01
+            ]
+          ]
+        },
+        {
+          "jenis": "mataair",
+          "mulai": 0.55,
+          "naik": 0.25
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "catatan",
+          "judul": "Beringin & air",
+          "langkah": [
+            {
+              "ikon": "hujan",
+              "teks": "Hujan"
+            },
+            {
+              "ikon": "akar",
+              "teks": "Akar menyerap"
+            },
+            {
+              "ikon": "mataair",
+              "teks": "Mata air"
+            }
+          ],
+          "kaki": "disimpan di tanah, dilepas pelan",
+          "mulai": 0.15,
+          "durasiAnim": 3.0,
+          "tahan": 1.0,
+          "y": 0.28,
+          "skala": 0.6,
+          "x": 0.73
+        }
+      ]
+    },
+    {
+      "narasi": "Sekarang lebih dari 11 ribu pohon berdiri di bukit itu.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              0,
+              2.7,
+              7.6
+            ],
+            "target": [
+              0,
+              1.1,
+              -6
+            ],
+            "fov": 44,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              1.3,
+              2.3,
+              6.1
+            ],
+            "target": [
+              -0.3,
+              1.0,
+              -6
+            ],
+            "fov": 42,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.27,
+          "aksi": "senang",
+          "hadap": 1,
+          "yaw": 0.4,
+          "z": 1.0
+        }
+      ],
+      "props": [
+        {
+          "jenis": "teks",
+          "x": 0.5,
+          "teks": "11 RIBU",
+          "anim": "muncul",
+          "dy": -600
+        }
+      ],
+      "dunia": "bukit-hijau",
+      "waktu": "cerah",
+      "kartu": [
+        {
+          "jenis": "starburst",
+          "teks": "11 RIBU",
+          "sub": "pohon beringin",
+          "x": 0.5,
+          "y": 0.2,
+          "mulai": 0.35,
+          "rot": -5,
+          "pada": "11"
+        }
+      ]
+    },
+    {
+      "narasi": "Air mengalir ke rumah dan sawah, dan panen yang dulu setahun sekali jadi dua sampai tiga kali.",
+      "set": "bukit",
+      "kamera": {
+        "orbit": {
+          "c": [
+            0,
+            0,
+            -1
+          ],
+          "r": 5.0,
+          "h": 1.6,
+          "a0": 150,
+          "a1": 196,
+          "t0": [
+            -0.6,
+            0.8,
+            -1.2
+          ],
+          "fov": 42,
+          "aper": 0.5,
+          "t1": [
+            -0.2,
+            1.0,
+            -1.8
+          ]
+        }
+      },
+      "aktor": [
+        {
+          "id": "hero",
+          "x": 0.66,
+          "aksi": "tunjuk",
+          "hadap": -1,
+          "yaw": 2.6
+        }
+      ],
+      "dunia": "bukit-hijau",
+      "waktu": "cerah",
+      "props": [
+        {
+          "jenis": "mataair",
+          "mulai": 0,
+          "naik": 0.1
+        }
+      ],
+      "kartu": [
+        {
+          "jenis": "chip",
+          "teks": "2-3x PANEN / TAHUN",
+          "warna": "hijau",
+          "x": 0.5,
+          "y": 0.09,
+          "mulai": 0.1,
+          "pada": "dua"
+        }
+      ]
+    },
+    {
+      "narasi": "Kang Darman kini mencuci tangan dengan air dari bukit yang dulu ia tertawakan.",
+      "set": "bukit",
+      "kamera": {
+        "kunci": [
+          {
+            "t": 0,
+            "pos": [
+              -0.2,
+              1.05,
+              1.3
+            ],
+            "target": [
+              -1.3,
+              0.45,
+              -0.9
+            ],
+            "fov": 36,
+            "aper": 0.5
+          },
+          {
+            "t": 1,
+            "pos": [
+              0.5,
+              2.0,
+              6.8
+            ],
+            "target": [
+              -0.6,
+              1.1,
+              -3
+            ],
+            "fov": 42,
+            "aper": 0.5
+          }
+        ]
+      },
+      "aktor": [
+        {
+          "id": "pengejek",
+          "x": 0.09,
+          "z": -0.5,
+          "aksi": "tanam",
+          "hadap": -1,
+          "yaw": 3.14
+        },
+        {
+          "id": "hero",
+          "x": 0.52,
+          "z": 0.2,
+          "aksi": "senang",
+          "hadap": -1,
+          "yaw": 2.7
+        }
+      ],
+      "efek": "kilat",
+      "dunia": "bukit-hijau",
+      "waktu": "pagi",
+      "props": [
+        {
+          "jenis": "mataair",
+          "mulai": 0,
+          "naik": 0.05
+        }
+      ]
+    }
+  ]
+}
